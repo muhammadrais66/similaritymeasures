@@ -1,0 +1,216 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+<div class="row">
+
+<div class="col-12">
+
+<h2 class="fw-bold">
+
+Dashboard
+
+</h2>
+
+<p class="text-muted">
+
+Analisis Perbandingan Metode Similarity pada
+Content-Based Recommendation Produk Liquid Vape
+
+</p>
+
+</div>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-3">
+
+<div class="card shadow border-0">
+
+<div class="card-body text-center">
+
+<h1 class="text-success">
+
+{{ produk }}
+
+</h1>
+
+<h5>
+
+Produk
+
+</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-3">
+
+<div class="card shadow border-0">
+
+<div class="card-body text-center">
+
+<h1 class="text-primary">
+
+{{ brand }}
+
+</h1>
+
+<h5>
+
+Brand
+
+</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-3">
+
+<div class="card shadow border-0">
+
+<div class="card-body text-center">
+
+<h1 class="text-warning">
+
+{{ flavor }}
+
+</h1>
+
+<h5>
+
+Flavor
+
+</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-3">
+
+<div class="card shadow border-0">
+
+<div class="card-body text-center">
+
+<h1 class="text-danger">
+
+{{ volume }}
+
+</h1>
+
+<h5>
+
+Metode
+
+</h5>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="card shadow border-0">
+
+<div class="card-header bg-success text-white">
+
+Alur Penelitian
+
+</div>
+
+<div class="card-body">
+
+<div class="row text-center">
+
+<div class="col">
+
+Dataset
+
+<br>
+
+⬇
+
+</div>
+
+<div class="col">
+
+Preprocessing
+
+<br>
+
+⬇
+
+</div>
+
+<div class="col">
+
+Feature
+
+<br>
+
+⬇
+
+</div>
+
+<div class="col">
+
+Similarity
+
+<br>
+
+⬇
+
+</div>
+
+<div class="col">
+
+Recommendation
+
+<br>
+
+⬇
+
+</div>
+
+<div class="col">
+
+Evaluation
+
+<br>
+
+⬇
+
+</div>
+
+<div class="col">
+
+🏆 Jaccard
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

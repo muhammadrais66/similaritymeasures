@@ -1,0 +1,60 @@
+PERBANDINGAN TOP-K RECOMMENDATION
+======================================================================
+
+INFORMASI PRODUK
+----------------------------------------------------------------------
+Nama Produk : THE O RAMA STRAWBERRY CHEESECAKE PF
+Brand       : THE O RAMA
+Flavor      : DESSERT
+Volume      : 30
+Harga       : 100000
+
+Top-K Recommendation : 5
+
+HASIL PERBANDINGAN
+----------------------------------------------------------------------
+Jumlah produk unik                 : 9
+Muncul pada 4 metode               : 1
+Muncul pada 3 metode               : 3
+Muncul pada 2 metode               : 2
+Muncul pada 1 metode               : 3
+
+Terdapat beberapa produk yang direkomendasikan oleh seluruh metode.
+
+TOP-K COSINE
+----------------------------------------------------------------------
+1. THE O RAMA STRAWBERRY CHEESECAKE 60ML (0.942989)
+2. THE O RAMA JUICE V2 (0.661782)
+3. THE O RAMA JUICE V1 (0.661062)
+4. THE O RAMA JUICE V3 (0.653570)
+5. THE O RAMA V1 9MG 30ML (0.625618)
+
+TOP-K JACCARD
+----------------------------------------------------------------------
+1. THE O RAMA STRAWBERRY CHEESECAKE 60ML (0.538462)
+2. THE O RAMA YUBARI MELON PF (0.538462)
+3. THE O RAMA JUICE V2 PODS (0.428571)
+4. THE O RAMA JUICE V3 PODS (0.428571)
+5. THE O RAMA JUICE V1 PODS (0.428571)
+
+TOP-K EUCLIDEAN
+----------------------------------------------------------------------
+1. THE O RAMA STRAWBERRY CHEESECAKE 60ML (0.240442)
+2. THE O RAMA JUICE V2 (0.115612)
+3. THE O RAMA JUICE V1 (0.115455)
+4. THE O RAMA JUICE V3 (0.113844)
+5. THE O RAMA V1 9MG 30ML (0.107170)
+
+TOP-K MANHATTAN
+----------------------------------------------------------------------
+1. THE O RAMA STRAWBERRY CHEESECAKE 60ML (0.142274)
+2. THE O RAMA YUBARI MELON PF (0.049271)
+3. THE O RAMA JUICE V2 (0.046321)
+4. THE O RAMA JUICE V1 (0.046262)
+5. THE O RAMA JUICE V3 (0.045864)
+
+KESIMPULAN
+----------------------------------------------------------------------
+Perbandingan empat metode similarity menunjukkan bahwa setiap metode menghasilkan urutan rekomendasi yang berbeda meskipun beberapa produk direkomendasikan secara bersamaan.
+Produk yang muncul pada lebih banyak metode menunjukkan tingkat konsistensi rekomendasi yang lebih tinggi.
+Proses analisis selesai dalam 43.6646 detik.

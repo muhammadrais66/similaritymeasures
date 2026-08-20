@@ -1,0 +1,116 @@
+================================================================================
+LAPORAN ANALISIS PERBANDINGAN METODE SIMILARITY
+================================================================================
+
+1. INFORMASI PRODUK
+--------------------------------------------------------------------------------
+Nama Produk : THE O RAMA STRAWBERRY CHEESECAKE PF
+Brand       : THE O RAMA
+Flavor      : DESSERT
+Volume      : 30 ml
+Harga       : Rp 100,000
+
+2. RINGKASAN ANALISIS
+--------------------------------------------------------------------------------
+Produk Dipilih                 : THE O RAMA STRAWBERRY CHEESECAKE PF
+Brand                          : THE O RAMA
+Flavor                         : DESSERT
+Volume                         : 30
+Harga                          : 100000
+Jumlah Produk                  : 996
+Jumlah Feature                 : 769
+Top-K                          : 5
+Produk Unik                    : 9
+Top-1 Cosine                   : THE O RAMA STRAWBERRY CHEESECAKE 60ML
+Nilai Cosine                   : 0.942989
+Top-1 Jaccard                  : THE O RAMA STRAWBERRY CHEESECAKE 60ML
+Nilai Jaccard                  : 0.538462
+Top-1 Euclidean                : THE O RAMA STRAWBERRY CHEESECAKE 60ML
+Nilai Euclidean                : 0.240442
+Top-1 Manhattan                : THE O RAMA STRAWBERRY CHEESECAKE 60ML
+Nilai Manhattan                : 0.142274
+Muncul pada 4 Metode           : 1
+Muncul pada 3 Metode           : 3
+Muncul pada 2 Metode           : 2
+Muncul pada 1 Metode           : 3
+Persentase 4 Metode (%)        : 11.11
+Persentase 3 Metode (%)        : 33.33
+Persentase 2 Metode (%)        : 22.22
+Persentase 1 Metode (%)        : 33.33
+Running Time (detik)           : 43.6646
+Runtime Cosine (100 Produk)    : 8.400001873572667e-06
+Runtime Jaccard (100 Produk)   : 7.469998672604561e-06
+Runtime Euclidean (100 Produk) : 6.953343593825897e-06
+Runtime Manhattan (100 Produk) : 7.380001867810885e-06
+Runtime Cosine (996 Produk)    : 0.0002208199972907702
+Runtime Jaccard (996 Produk)   : 0.000130686672249188
+Runtime Euclidean (996 Produk) : 5.451333709061146e-05
+Runtime Manhattan (996 Produk) : 6.084999768063426e-05
+Kompleksitas                   : O(n log n)
+
+3. STATISTIK SETIAP METODE
+--------------------------------------------------------------------------------
+
+    Parameter     Cosine    Jaccard  Euclidean  Manhattan
+      Minimum  -1.000000  -1.000000  -1.000000  -1.000000
+     Maksimum   0.942989   0.538462   0.240442   0.142274
+         Mean   0.032812   0.074643   0.073979   0.023204
+       Median   0.012376   0.058824   0.075304   0.023667
+      Std Dev   0.085151   0.084814   0.035207   0.032873
+     Variance   0.007251   0.007193   0.001240   0.001081
+           Q1   0.003011   0.000000   0.070092   0.021870
+           Q3   0.018601   0.125000   0.079595   0.025906
+Jumlah > 0.75   1.000000   0.000000   0.000000   0.000000
+Jumlah > 0.50   9.000000   2.000000   0.000000   0.000000
+Jumlah > 0.25   7.000000  20.000000   0.000000   0.000000
+Jumlah <=0.25 979.000000 974.000000 996.000000 996.000000
+
+4. RANKING METODE
+--------------------------------------------------------------------------------
+
+   Metode  Top-1 Similarity  Rata-rata Similarity  Ranking
+   Cosine          0.942989              0.709004        1
+  Jaccard          0.538462              0.472527        2
+Euclidean          0.240442              0.138505        3
+Manhattan          0.142274              0.065998        4
+
+5. SKOR METODE
+--------------------------------------------------------------------------------
+
+   Metode  Top-1 Similarity  Rata-rata Similarity  Ranking  Skor (%)    Kategori
+   Cosine          0.942989              0.709004        1    100.00 Sangat Baik
+  Jaccard          0.538462              0.472527        2     66.65       Cukup
+Euclidean          0.240442              0.138505        3     19.54      Rendah
+Manhattan          0.142274              0.065998        4      9.31      Rendah
+
+6. PRODUK YANG MUNCUL PADA LEBIH DARI SATU METODE
+--------------------------------------------------------------------------------
+
+                          Nama Produk Cosine Jaccard Euclidean Manhattan  Jumlah Metode  Persentase (%)        Status
+THE O RAMA STRAWBERRY CHEESECAKE 60ML      ✓       ✓         ✓         ✓              4           100.0 Sangat Tinggi
+                  THE O RAMA JUICE V1      ✓                 ✓         ✓              3            75.0        Tinggi
+                  THE O RAMA JUICE V2      ✓                 ✓         ✓              3            75.0        Tinggi
+                  THE O RAMA JUICE V3      ✓                 ✓         ✓              3            75.0        Tinggi
+               THE O RAMA V1 9MG 30ML      ✓                 ✓                        2            50.0        Sedang
+           THE O RAMA YUBARI MELON PF              ✓                   ✓              2            50.0        Sedang
+             THE O RAMA JUICE V1 PODS              ✓                                  1            25.0        Rendah
+             THE O RAMA JUICE V2 PODS              ✓                                  1            25.0        Rendah
+             THE O RAMA JUICE V3 PODS              ✓                                  1            25.0        Rendah
+
+7. TOP-K PERBANDINGAN
+--------------------------------------------------------------------------------
+
+ Ranking                         Produk Cosine Brand Cosine Flavor Cosine  Volume Cosine  Similarity Cosine                        Produk Jaccard Brand Jaccard Flavor Jaccard  Volume Jaccard  Similarity Jaccard                      Produk Euclidean Brand Euclidean Flavor Euclidean  Volume Euclidean  Similarity Euclidean                      Produk Manhattan Brand Manhattan Flavor Manhattan  Volume Manhattan  Similarity Manhattan
+       1 THE O RAMA STRAWBERRY CHEESECAKE 60ML   THE O RAMA       DESSERT             60           0.942989 THE O RAMA STRAWBERRY CHEESECAKE 60ML    THE O RAMA        DESSERT              60            0.538462 THE O RAMA STRAWBERRY CHEESECAKE 60ML      THE O RAMA          DESSERT                60              0.240442 THE O RAMA STRAWBERRY CHEESECAKE 60ML      THE O RAMA          DESSERT                60              0.142274
+       2                   THE O RAMA JUICE V2   THE O RAMA       MENTHOL             60           0.661782            THE O RAMA YUBARI MELON PF    THE O RAMA          FRUIT              30            0.538462                   THE O RAMA JUICE V2      THE O RAMA          MENTHOL                60              0.115612            THE O RAMA YUBARI MELON PF      THE O RAMA            FRUIT                30              0.049271
+       3                   THE O RAMA JUICE V1   THE O RAMA       MENTHOL             60           0.661062              THE O RAMA JUICE V2 PODS    THE O RAMA        MENTHOL              30            0.428571                   THE O RAMA JUICE V1      THE O RAMA          MENTHOL                60              0.115455                   THE O RAMA JUICE V2      THE O RAMA          MENTHOL                60              0.046321
+       4                   THE O RAMA JUICE V3   THE O RAMA       MENTHOL             60           0.653570              THE O RAMA JUICE V3 PODS    THE O RAMA        MENTHOL              30            0.428571                   THE O RAMA JUICE V3      THE O RAMA          MENTHOL                60              0.113844                   THE O RAMA JUICE V1      THE O RAMA          MENTHOL                60              0.046262
+       5                THE O RAMA V1 9MG 30ML   THE O RAMA         FRUIT             30           0.625618              THE O RAMA JUICE V1 PODS    THE O RAMA        MENTHOL              30            0.428571                THE O RAMA V1 9MG 30ML      THE O RAMA            FRUIT                30              0.107170                   THE O RAMA JUICE V3      THE O RAMA          MENTHOL                60              0.045864
+
+8. KESIMPULAN
+--------------------------------------------------------------------------------
+- Produk yang dianalisis adalah THE O RAMA STRAWBERRY CHEESECAKE PF.
+- Metode terbaik adalah Cosine dengan rata-rata similarity 0.709004 dan skor 100.00%.
+- Metode dengan performa terendah adalah Manhattan dengan rata-rata similarity 0.065998.
+- Sebanyak 1 produk muncul pada seluruh metode (100% konsisten).
+- Top-5 digunakan sebagai dasar evaluasi keempat metode similarity.

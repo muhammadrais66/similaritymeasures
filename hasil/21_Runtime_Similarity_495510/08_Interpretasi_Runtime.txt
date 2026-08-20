@@ -1,0 +1,22 @@
+HASIL PERHITUNGAN RUNTIME METODE SIMILARITY
+==============================================================================
+
+Dataset                 : 996 produk
+Jumlah feature         : 769
+Jumlah pasangan unik   : 495.510
+Rumus pasangan         : n(n-1)/2
+Pengulangan             : 30 kali
+
+HASIL RUNTIME PADA 996 PRODUK
+------------------------------------------------------------------------------
+Cosine      : 0.305808 detik
+Jaccard     : 1.096220 detik
+Euclidean   : 0.389195 detik
+Manhattan   : 0.472342 detik
+
+Runtime tercepat        : Cosine
+Runtime terlama         : Jaccard
+
+Catatan metodologi:
+Runtime mengukur proses perhitungan similarity seluruh pasangan produk unik, bukan waktu ranking Top-K dari matrix similarity yang sudah tersedia.
+Untuk 996 produk, jumlah pasangan unik adalah 996 x 995 / 2 = 495.510.

@@ -1,0 +1,69 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+<h2 class="fw-bold">
+
+Preprocessing
+
+</h2>
+
+<p class="text-muted">
+
+Menampilkan seluruh hasil preprocessing penelitian.
+
+</p>
+
+<hr>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<div class="list-group">
+
+{% for nama,file in menu.items() %}
+
+<a
+href="/preprocessing?file={{ nama }}"
+class="list-group-item list-group-item-action {% if pilihan==nama %}active{% endif %}">
+
+{{ nama }}
+
+</a>
+
+{% endfor %}
+
+</div>
+
+</div>
+
+<div class="col-md-9">
+
+{% if data %}
+
+<div style="overflow-x:auto; max-height:700px;">
+
+{{ data|safe }}
+
+</div>
+
+{% else %}
+
+<div class="alert alert-info">
+
+Silakan pilih salah satu proses preprocessing di sebelah kiri.
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

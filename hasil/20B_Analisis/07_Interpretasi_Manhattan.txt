@@ -1,0 +1,45 @@
+ANALISIS COSINE SIMILARITY
+============================================================
+
+Jumlah Produk               : 996
+Jumlah Pasangan             : 495510
+Jumlah Feature              : 769
+
+STATISTIK
+------------------------------------------------------------
+Jumlah Produk            : 996
+Jumlah Pasangan          : 495510
+Minimum                  : 0.012302
+Maksimum                 : 1.000000
+Mean                     : 0.030230
+Median                   : 0.028800
+Standar Deviasi          : 0.008993
+Variance                 : 0.000081
+Quartile 1               : 0.024889
+Quartile 3               : 0.033733
+Range                    : 0.987698
+Skewness                 : 8.607577
+Kurtosis                 : 540.463495
+
+INTERPRETASI
+------------------------------------------------------------
+- Rata-rata Manhattan Similarity masih rendah sehingga sebagian besar pasangan produk memiliki tingkat kemiripan yang rendah.
+- Distribusi sangat miring ke kanan (positively skewed). Mayoritas pasangan produk memiliki similarity rendah.
+Metode Manhattan Similarity berhasil menghasilkan rekomendasi produk berdasarkan kemiripan fitur menggunakan pendekatan Content-Based Recommendation.
+
+TOP RECOMMENDATION
+------------------------------------------------------------
+Produk yang dianalisis : THE O RAMA STRAWBERRY CHEESECAKE PF
+
+Lima rekomendasi terbaik:
+1. THE O RAMA STRAWBERRY CHEESECAKE 60ML (Similarity = 0.142274)
+2. THE O RAMA YUBARI MELON PF (Similarity = 0.049271)
+3. THE O RAMA JUICE V2 (Similarity = 0.046321)
+4. THE O RAMA JUICE V1 (Similarity = 0.046262)
+5. THE O RAMA JUICE V3 (Similarity = 0.045864)
+
+KESIMPULAN
+------------------------------------------------------------
+Metode Euclidean Similarity berhasil menghasilkan rekomendasi produk berdasarkan kemiripan fitur menggunakan pendekatan Content-Based Recommendation.
+Semakin besar nilai Euclidean Similarity, semakin tinggi tingkat kemiripan antar produk.
+Proses analisis selesai dalam 24.6028 detik.

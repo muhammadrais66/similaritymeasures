@@ -1,0 +1,45 @@
+ANALISIS JACCARD SIMILARITY
+============================================================
+
+Jumlah Produk               : 996
+Jumlah Pasangan             : 495510
+Jumlah Feature              : 768
+
+STATISTIK
+------------------------------------------------------------
+Jumlah Produk            : 996
+Jumlah Pasangan          : 495510
+Minimum                  : 0.000000
+Maksimum                 : 1.000000
+Mean                     : 0.116940
+Median                   : 0.076923
+Standar Deviasi          : 0.111769
+Variance                 : 0.012492
+Quartile 1               : 0.000000
+Quartile 3               : 0.181818
+Range                    : 1.000000
+Skewness                 : 1.270289
+Kurtosis                 : 2.725344
+
+INTERPRETASI
+------------------------------------------------------------
+- Rata-rata similarity rendah sehingga sebagian besar produk memiliki karakteristik yang berbeda.
+- Distribusi sangat miring ke kanan (positively skewed). Mayoritas pasangan produk memiliki similarity rendah.
+- Distribusi relatif mendekati distribusi normal.
+
+TOP RECOMMENDATION
+------------------------------------------------------------
+Produk yang dianalisis : THE O RAMA STRAWBERRY CHEESECAKE PF
+
+Lima rekomendasi terbaik:
+1. THE O RAMA STRAWBERRY CHEESECAKE 60ML (Similarity = 0.538462)
+2. THE O RAMA YUBARI MELON PF (Similarity = 0.538462)
+3. THE O RAMA JUICE V2 PODS (Similarity = 0.428571)
+4. THE O RAMA JUICE V3 PODS (Similarity = 0.428571)
+5. THE O RAMA JUICE V1 PODS (Similarity = 0.428571)
+
+KESIMPULAN
+------------------------------------------------------------
+Metode Jaccard Similarity berhasil menghasilkan rekomendasi produk berdasarkan kemiripan fitur menggunakan pendekatan Content-Based Recommendation.
+Semakin besar nilai similarity, semakin tinggi tingkat kemiripan antar produk.
+Proses analisis selesai dalam 19.0482 detik.

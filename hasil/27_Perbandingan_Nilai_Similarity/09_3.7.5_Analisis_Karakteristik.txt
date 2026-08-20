@@ -1,0 +1,12 @@
+ANALISIS PERBANDINGAN KARAKTERISTIK METODE
+================================================================================
+
+Metode dengan rata-rata similarity tertinggi adalah Jaccard dengan nilai 0.116940.
+Metode dengan rata-rata similarity terendah adalah Manhattan dengan nilai 0.030230.
+
+Variasi nilai similarity terbesar ditunjukkan oleh metode Jaccard dengan standar deviasi 0.111769.
+Variasi nilai similarity terkecil ditunjukkan oleh metode Manhattan dengan standar deviasi 0.008993.
+
+Perbandingan karakteristik dilakukan berdasarkan rentang nilai, rata-rata, median, penyebaran, dan distribusi nilai similarity.
+Nilai similarity yang lebih tinggi menunjukkan tingkat kemiripan yang lebih besar menurut metode yang digunakan.
+Perbedaan skala distribusi similarity antar metode perlu diperhatikan ketika membandingkan nilai similarity secara langsung.

@@ -1,0 +1,9 @@
+======================================================================
+KESIMPULAN PERBANDINGAN METODE
+======================================================================
+
+Produk yang dianalisis adalah THE O RAMA STRAWBERRY CHEESECAKE PF.
+Metode terbaik adalah Cosine dengan rata-rata similarity 0.709004 dan skor 100.00%.
+Metode dengan performa terendah adalah Manhattan dengan rata-rata similarity 0.065998.
+Sebanyak 1 produk muncul pada seluruh metode (100% konsisten).
+Top-5 digunakan sebagai dasar evaluasi keempat metode similarity.

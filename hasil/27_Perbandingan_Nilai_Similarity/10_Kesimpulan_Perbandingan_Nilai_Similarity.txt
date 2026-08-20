@@ -1,0 +1,7 @@
+- Analisis dilakukan terhadap 996 produk dengan empat metode similarity, yaitu Cosine, Jaccard, Euclidean, dan Manhattan.
+- Rata-rata similarity tertinggi diperoleh oleh metode Jaccard dengan nilai 0.116940.
+- Rata-rata similarity terendah diperoleh oleh metode Manhattan dengan nilai 0.030230.
+- Analisis Top-5 dilakukan berdasarkan produk THE O RAMA STRAWBERRY CHEESECAKE PF.
+- Korelasi Spearman digunakan untuk mengetahui tingkat kesamaan urutan ranking yang dihasilkan oleh masing-masing metode.
+- Perbandingan karakteristik dilakukan menggunakan minimum, maksimum, mean, median, standar deviasi, kuartil, IQR, dan distribusi nilai similarity.
+- Hasil analisis ini digunakan sebagai dasar pembahasan perbandingan metode similarity pada Bab IV.
